@@ -1,0 +1,56 @@
+name: Toffee Live Scraper + M3U Generator
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/30 * * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: toffee-scraper
+  cancel-in-progress: true
+
+jobs:
+  scrape-and-publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          pip install requests playwright
+          playwright install chromium --with-deps
+
+      - name: Run scraper + build M3U
+        env:
+          DEVICE_TOKEN: ${{ secrets.DEVICE_TOKEN }}
+        run: python ZoFFee.py
+
+      - name: Commit & push M3U
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add toffee.m3u results/ 2>/dev/null || true
+          if git diff --staged --quiet; then
+            echo "No changes."
+          else
+            git commit -m "Update Toffee M3U [skip ci] $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            git push
+          fi
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: toffee-results
+          path: results/
+          retention-days: 7
