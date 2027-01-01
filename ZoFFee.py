@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """
-MODE=full    -> HTTP ডিসকভারি + API + স্লাগ প্রোব  (~৬০-৯০ সে)
-MODE=refresh -> শুধু edge-cache-token rotate        (~২০-৪০ সে)
 MODE=auto    -> state দেখে নিজেই ঠিক করে (ডিফল্ট)
+MODE=full    -> discovery + API + slug probe
+MODE=refresh -> শুধু edge-cache-token rotate
 """
 
-import os, re, json, time, socket, random, sys, glob, threading
+import os, re, json, time, socket, random, sys, threading
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 import requests
@@ -17,7 +17,6 @@ BUDGET = int(os.getenv("BUDGET", "150"))
 FULL_BUDGET = int(os.getenv("FULL_BUDGET", "420"))
 MAX_PROBE = int(os.getenv("MAX_PROBE", "8"))
 
-# ---------------- watchdog ----------------
 _t = None
 _lk = threading.Lock()
 
@@ -48,7 +47,8 @@ def _doh(host):
     for rt in ("A", "AAAA"):
         try:
             r = requests.get("https://dns.google/resolve", timeout=6,
-                             params={"name": host, "type": rt, "edns_client_subnet": ECS})
+                             params={"name": host, "type": rt,
+                                     "edns_client_subnet": ECS})
             for a in r.json().get("Answer", []):
                 if a.get("type") in (1, 28):
                     ips.append(a["data"])
@@ -72,49 +72,103 @@ socket.getaddrinfo = _patched
 # ---------------- Config ----------------
 SITE = "https://toffeelive.com"
 PAGES = [f"{SITE}/en/live", f"{SITE}/bn/live", f"{SITE}/en/sports"]
+COMMUNITY = ("https://raw.githubusercontent.com/mrbro01x/toffee_v3/"
+             "main/toffee_channels.json")
 API = "https://entitlement-prod.services.toffeelive.com/toffee/BD/DK/web/playback"
 TOKEN = os.getenv("DEVICE_TOKEN")
 OUT, M3U = "results", "toffee.m3u"
 STATE, META, SLUGS = f"{OUT}/results.json", f"{OUT}/meta.json", f"{OUT}/slugs.json"
 os.makedirs(OUT, exist_ok=True)
 
-UA = ("Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36")
+UAS = [
+ "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
+ "Toffee (Linux;Android 14) AndroidXMedia3/1.1.1/64103898/4d2ec9b8c7534adc",
+ "Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36",
+]
+UA = UAS[1]
 H = {"Accept": "application/json", "Content-Type": "application/json",
-     "User-Agent": UA, "Origin": SITE, "Referer": SITE + "/",
-     "Accept-Language": "en-US,en;q=0.9,bn;q=0.8"}
+     "User-Agent": UA, "Origin": SITE, "Referer": SITE + "/"}
 if TOKEN:
     H["Authorization"] = f"Bearer {TOKEN}"
 
-# সম্প্রদায়-যাচাই করা slug (নাম -> slug), প্রোবের জন্য
+# এমবেডেড seed: cid -> name (পেজ থেকে সংগৃহীত আসল ID)
+SEED_IDS = {
+ "kK2aX5UBrjBfS2_RBcKf": "Zee Bangla", "0C63X5UBv9knK3AHxaOs": "HUM",
+ "T9O9X5UBm1RY_In7UXFv": "HUM Masala", "WtPBX5UBm1RY_In7mXEU": "HUM Sitaray",
+ "DNMXs5UBm1RY_In7IJ72": "Toffee TV", "wHLVIJ4B7a1HdMSjaGLJ": "NTV",
+ "xi6xX5UBv9knK3AH9aMk": "Sony Aath", "qnv835oBcqxnFHJBuQcB": "Channel i",
+ "7x0Jd5YBEef-9-uVv_Gy": "Zee Anmol", "PS6F-JQBv9knK3AHqjVz": "B4U Music",
+ "DK8dd5YBrjBfS2_Ru22e": "Zing", "-y50-JQBv9knK3AHLzSn": "Sony Entertainment Television HD",
+ "py5j-JQBv9knK3AHxDTY": "Sony Ten Sports 1 HD", "sy5m-JQBv9knK3AHYTTk": "Sony Ten Sports 2 HD",
+ "ltPQX5UBm1RY_In7b3F1": "Zee TV HD", "5cwRnZUBtpl-Sbt7wWrN": "&TV HD",
+ "5y7HX5UBv9knK3AHs6Nk": "Zee Cinema HD", "Uy6Q-JQBv9knK3AHcDUQ": "Eurosport HD",
+ "Xi_Ga5oBNnOkwJLWkhKP": "Somoy TV", "JiK-_poBEef-9-uVZv6L": "Bangla TV",
+ "o3v235oBcqxnFHJBkAdC": "Ekhon TV", "0y_tDJsBNnOkwJLWNrdE": "Global TV",
+ "b60Ss5UBrjBfS2_RJPb8": "Toffee Movies", "PiL635oBEef-9-uV2uCe": "Jamuna TV",
+ "KECGB54BuUSiBsg_dHyj": "Rajdhani TV", "ES_cZZsBNnOkwJLW1Oz1": "Independent TV",
+ "WyPuDJsBEef-9-uVUA_z": "Channel S", "JS1AqZgBNnOkwJLWlwg-": "EPL channel 1",
+ "Mi1QqZgBNnOkwJLWxggo": "EPL channel 2", "Pi1TqZgBNnOkwJLWVggf": "EPL channel 3",
+ "OyEz-ZgBEef-9-uVnhcx": "EPL Channel 4", "6CHi_5gBEef-9-uV-Bx_": "EPL Channel 5",
+ "6y_b4poBNnOkwJLWmn7X": "EPL Channel 6", "li_llpsBNnOkwJLWzf3P": "EPL channel 7",
+ "x3volpsBcqxnFHJBS5w8": "EPL channel 8", "HHnAgJkBcqxnFHJBabwO": "BFL Live 1",
+ "MXnGgJkBcqxnFHJBILyR": "BFL Live 2", "nUB7JJ4BuUSiBsg_sKJF": "BFL Live 5",
+ "F9UM56ABalKyvLQIr9B1": "AWSN TV", "S9bzFaEBalKyvLQIrh3b": "Al Jazeera",
+ "vi5n-JQBv9knK3AHqzTC": "Sony Ten Sports 3 HD", "VC6Q-JQBv9knK3AHhTXt": "Sony Max HD",
+ "PC6F-JQBv9knK3AHlTUO": "Sony Max", "QMwWnZUBtpl-Sbt7S2sx": "Sony Pix HD",
+ "KC6x-JQBv9knK3AHqjYc": "Sony Sab HD", "1i6e-JQBv9knK3AHHTXR": "Sony Sab",
+ "KS6x-JQBv9knK3AHwDZy": "Colors", "ny6W-JQBv9knK3AHujXC": "Colors Rishtey",
+ "7C6j-JQBv9knK3AHVzUA": "& Pictures HD", "-C7MX5UBv9knK3AHdKOi": "Star Plus",
+ "mC6W-JQBv9knK3AHfDWA": "Star Gold", "AS6s-JQBv9knK3AHDTZb": "Star Bharat",
+ "1y6e-JQBv9knK3AHNDWb": "Star Jalsha", "7S6j-JQBv9knK3AHbzXC": "Zee Bollywood",
+ "U3QEd5YBcqxnFHJBpYzc": "Zee Action", "Ny61-JQBv9knK3AHgzZ7": "Zee Cafe HD",
+ "Pc3RD5YBtpl-Sbt7doxr": "Zee Bangla Cinema", "Ni61-JQBv9knK3AHcDYc": "Zee News",
+ "2S5t-JQBv9knK3AHJTTW": "Zee Business", "Ai51-JQBv9knK3AH_jWs": "B4U Movies",
+ "Ii5_-JQBv9knK3AHLDV3": "Sony Max 2", "ay7uX5UBv9knK3AHs6TI": "Sony Wah",
+ "Ay6s-JQBv9knK3AHJTY1": "Sony Pal", "OnSlPJYBcqxnFHJB6lFX": "Sony BBC Earth HD",
+ "ES55-JQBv9knK3AHNDWC": "Sony BBC Earth", "Ly6C-JQBv9knK3AHOjXt": "Animal Planet HD",
+ "MC6C-JQBv9knK3AHUzUT": "Animal Planet", "IC5_-JQBv9knK3AHFDXh": "Discovery HD",
+ "ra2x_pQBrjBfS2_RWG9l": "Discovery", "V__o054BObUt2AG6LL5C": "Discovery Science",
+ "JNQA_58BalKyvLQIhiVD": "Discovery Turbo", "rYOv_p8BJIOHmUelrnXh": "TLC HD",
+ "1YPq_p8BJIOHmUelSHXc": "TLC", "7oPt_p8BJIOHmUelhXWj": "History TV",
+ "CNT2_p8BalKyvLQIBSUG": "Investigation Discovery HD", "G4ML_58BJIOHmUelNXZr": "Cartoon Network HD",
+ "DYMI_58BJIOHmUelm3aK": "Cartoon Network", "FdT9_p8BalKyvLQIpCUP": "Discovery Kids",
+ "30CTPp4BuUSiBsg_hsEF": "Nick", "9UCXPp4BuUSiBsg_TsEu": "Nick Jr",
+ "NtUqvqABalKyvLQIAm9I": "Pogo", "O9UsvqABalKyvLQIY2-G": "Sonic",
+ "I4fIpqEBJIOHmUelirBF": "Sony Yay", "itdbVKEBalKyvLQI94RR": "Quran TV",
+ "JdjLpqEBalKyvLQIrDPD": "Sunnah TV", "9dijmqEBalKyvLQIIAFj": "Islamic TV",
+}
+
 SEED = {
  "zee bangla": "zee_bangla", "hum": "hum_tv", "hum masala": "hum_masala",
  "hum sitaray": "hum_sitaray", "toffee tv": "toffee_drama", "ntv": "n_tv",
  "sony aath": "sonyaath", "channel i": "channel_i", "zee anmol": "zee_anmol",
- "b4u music": "b4u_music", "zing": "zing_sd", "sony entertainment television hd": "sonyentertainmnt_hd",
+ "b4u music": "b4u_music", "zing": "zing_sd",
+ "sony entertainment television hd": "sonyentertainmnt_hd",
  "sony sab hd": "sonysab_hd", "zee tv hd": "zee_tv_hd", "and tv hd": "and_tv_hd",
  "sony entertainment television": "sony_entertainment", "somoy tv": "somoy_tv",
  "bangla tv": "bangla_tv", "ekhon tv": "ekhon_tv", "global tv": "globaltv",
- "toffee movies": "toffee_movie", "jamuna tv": "jamuna_tv", "rajdhani tv": "rajdhani_tv",
- "independent tv": "independent_tv", "channel s": "channel_s_tv", "ekattor tv": "ekattor_tv",
- "ananda tv": "anandatv", "bijoy tv": "bijoytv", "islamic tv": "islamic_tv",
- "asian tv hd": "asian_tv", "desh tv": "desh_tv", "nexus tv": "nexus_tv",
- "mohona tv": "mohona_tv", "euro sport hd": "euro_sports_hd", "eurosport hd": "euro_sports_hd",
- "awsn tv": "awsn", "sony ten sports 1 hd": "sony_sports_1_hd",
- "sony ten sports 2 hd": "sony_sports_2_hd", "sony ten sports 5 hd": "sony_sports_5_hd",
- "sony max hd": "sony_max_hd", "sony max": "sony_max", "sony pix hd": "sonypix_hd",
- "zee cafe hd": "zee_cafe_hd", "b4u movies": "b4u_movies", "sony max 2": "sonymax_2",
+ "toffee movies": "toffee_movie", "jamuna tv": "jamuna_tv",
+ "rajdhani tv": "rajdhani_tv", "independent tv": "independent_tv",
+ "channel s": "channel_s_tv", "ekattor tv": "ekattor_tv", "ananda tv": "anandatv",
+ "bijoy tv": "bijoytv", "asian tv hd": "asian_tv", "desh tv": "desh_tv",
+ "nexus tv": "nexus_tv", "mohona tv": "mohona_tv", "euro sport hd": "euro_sports_hd",
+ "eurosport hd": "euro_sports_hd", "awsn tv": "awsn",
+ "sony ten sports 1 hd": "sony_sports_1_hd", "sony ten sports 2 hd": "sony_sports_2_hd",
+ "sony ten sports 5 hd": "sony_sports_5_hd", "sony max hd": "sony_max_hd",
+ "sony max": "sony_max", "sony pix hd": "sonypix_hd", "zee cafe hd": "zee_cafe_hd",
+ "b4u movies": "b4u_movies", "sony max 2": "sonymax_2",
  "zee bangla cinema": "zee_bangla_cinema", "and pictures hd": "andpicture_hd",
- "zee bollywood": "zee_bolly", "zee action": "zee_action", "zee cinema hd": "zee_cinema_hd",
- "al jazeera": "al_jazeera", "france24": "france_24", "dw": "dw_tv", "cnn": "cnn",
- "trt world": "trt_world", "tlc hd": "tlc_hd", "tlc": "tlc_sd",
- "animal planet hd": "animal_planet_hd", "animal planet": "animal_planet_sd",
- "sony bbc earth hd": "sonybbc_earth_hd", "discovery hd": "discovery_hd",
- "discovery": "discovery_sd", "discovery science": "discovery_science",
- "discovery turbo": "discovery_turbo", "investigation discovery hd": "discovary_investigation_hd",
+ "zee bollywood": "zee_bolly", "zee action": "zee_action",
+ "zee cinema hd": "zee_cinema_hd", "al jazeera": "al_jazeera",
+ "france24": "france24", "dw": "dw_tv", "cnn": "cnn", "trt world": "trt_world",
+ "tlc hd": "tlc_hd", "tlc": "tlc_sd", "animal planet hd": "animal_planet_hd",
+ "animal planet": "animal_planet_sd", "sony bbc earth hd": "sonybbc_earth_hd",
+ "discovery hd": "discovery_hd", "discovery": "discovery_sd",
+ "discovery science": "discovery_science", "discovery turbo": "discovery_turbo",
+ "investigation discovery hd": "discovary_investigation_hd",
  "cartoon network hd": "cartoon_network_hd", "cartoon network": "cartoon_network_sd",
  "discovery kids": "discovery_kids", "pogo": "pogo_sd", "sony yay": "sonyyay",
- "sunnah tv": "saudi_sunnah", "quran tv": "saudi_quran", "channel 24": "channel_24",
+ "quran tv": "saudi_quran", "sunnah tv": "saudi_sunnah", "channel 24": "channel_24",
  "dbc news": "dbc_news", "atn news": "atn_news", "news24": "news24hd",
  "satv hd": "satv_hd", "rtv": "rtv_b", "banglavision": "bangla_vision",
  "atn bangla": "atn_bangla", "boishakhi tv": "boishakhi", "channel 9": "channel_9",
@@ -125,19 +179,18 @@ SEED = {
  "sony wah": "sony_wah", "sony pal": "sony_pal", "zee news": "zee_news",
  "rtr planeta": "rtr_planet", "euro news": "euro_news", "arirang tv": "arirang",
  "channel news asia": "channel_n_asia", "zee business": "zee_business",
- "kbs world 24": "kbs_world24", "tv5monde": "tv5_monde", "aljazeera arabic": "aljazeera_arabic",
- "nhk world-japan": "nhk_world", "france24": "france24", "rt": "rt",
- "zoom": "zoom_tv", "mtv beats hd": "mtv_beats_hd", "mtv india": "mtv",
- "vh1 hd": "vh1_hd", "nick": "nick", "nick jr": "nick_junior", "sonic": "sonic",
+ "kbs world 24": "kbs_world24", "tv5monde": "tv5_monde",
+ "nhk world-japan": "nhk_world", "rt": "rt", "zoom": "zoom_tv",
+ "mtv beats hd": "mtv_beats_hd", "mtv india": "mtv", "vh1 hd": "vh1_hd",
+ "nick": "nick", "nick jr": "nick_junior", "sonic": "sonic",
  "ngc": "ngc_sd", "ngc wild": "ngc_wild", "discovery asia": "discovery_asia",
  "fox life": "fox_life", "history tv": "history_tv", "tech storm": "tech_storm",
  "infinity hd": "colors_infinity_hd", "comedy central hd": "comedy_central_hd",
  "colors bangla": "colors_b", "colors bangla cinema": "colors_bangla_cinema",
  "star jalsha": "star_jalsha", "jalsha movies": "jalsha_movies",
- "sony pix": "sony_pix", "i film english": "iflim_english", "lotus macau": "lotus_macau",
- "quran tv hd": "quran_tv", "zee tv": "zee_tv_hd", "sony ten 1": "ten_1",
- "sony ten 2": "ten_2", "sony ten 3": "ten_3", "sony six": "sony_six",
- "sony six hd": "sony_six_hd", "ten cricket": "ten_cricket",
+ "sony pix": "sony_pix", "i film english": "iflim_english",
+ "lotus macau": "lotus_macau", "ten cricket": "ten_cricket",
+ "ten 1": "ten_1", "ten 2": "ten_2", "ten 3": "ten_3",
 }
 
 URL_RE = re.compile(r"(https?://[^/]+)(/(?:cdn/live|live)/[^?#]+)"
@@ -158,8 +211,7 @@ def variants(name):
     out = [b, b[:-3] if b.endswith(("_hd", "_sd")) else b + "_hd",
            b + "_sd", b.replace("_hd", ""), b.replace("tv", "_tv"),
            b.replace("sony_ten_", "sony_sports_"), b.replace("sony_ten_", "sony_"),
-           b.replace("television", "tv"), b.replace("_and_", "_"),
-           b.replace("and_", ""), b.replace("sony_", ""), "sony_" + b]
+           b.replace("television", "tv"), b.replace("sony_", ""), "sony_" + b]
     if b.endswith("_hd"):
         out.append(b[:-3] + "_hd")
     s = SEED.get(norm(name))
@@ -168,11 +220,10 @@ def variants(name):
     return list(dict.fromkeys(x.strip("_") for x in out if x and x.strip("_")))
 
 # ---------------- HTTP ----------------
-def get(url, **kw):
-    kw.setdefault("timeout", 12)
-    kw.setdefault("headers", {"User-Agent": UA, "Referer": SITE + "/",
-                              "Accept-Language": "en-US,en;q=0.9"})
-    return requests.get(url, **kw)
+def fetch(url, ua=None, timeout=15):
+    return requests.get(url, timeout=timeout,
+                        headers={"User-Agent": ua or UA, "Referer": SITE + "/",
+                                 "Accept-Language": "en-US,en;q=0.9"})
 
 def find_stream(o):
     r = []
@@ -208,39 +259,69 @@ def alive(url, timeout=6):
     except Exception:
         return False
 
-# ---------------- discovery (পুরো HTTP) ----------------
+# ---------------- discovery ----------------
 ANCHOR = re.compile(
     r'href="[^"]*/watch/([A-Za-z0-9_\-]{15,30})"[\s\S]{0,300}?alt="([^"]{1,80})"')
-LOGO = re.compile(r'assets-prod\.services\.toffeelive\.com/[^"\s]*?/'
-                  r'([A-Za-z0-9_\-]{15,30})/posters/[0-9a-f\-]{36}\.\w+')
+SLUG_IN_LINK = re.compile(r"/(?:cdn/live|live)/([^/?#]+)/")
 
-def discover():
-    found = {}
+def from_community(found, slug_map):
+    try:
+        r = fetch(COMMUNITY, timeout=20)
+        if r.status_code != 200:
+            log(f"community HTTP {r.status_code}")
+            return
+        data = r.json()
+        chans = data.get("channels") or data
+        n = 0
+        for ch in chans:
+            cid = ch.get("channel_id") or ch.get("id")
+            name = ch.get("channel_name") or ch.get("name")
+            if not cid or not name:
+                continue
+            found.setdefault(cid, {"id": cid, "name": name.strip(),
+                                   "logo": ch.get("logo") or "",
+                                   "premium": False})
+            m = SLUG_IN_LINK.search(ch.get("link") or "")
+            if m:
+                slug_map[cid] = m.group(1)
+            n += 1
+        log(f"community: {n}")
+    except Exception as e:
+        log(f"community: {e}")
+
+def from_pages(found):
     for p in PAGES:
-        try:
-            r = get(p)
-            html = r.text
-        except Exception as e:
-            log(f"page {p}: {e}")
-            continue
-        for cid, name in ANCHOR.findall(html):
-            found.setdefault(cid, {"id": cid, "name": name.strip(), "logo": ""})
-        for cid, path in LOGO.findall(html):
-            if cid in found and not found[cid]["logo"]:
-                found[cid]["logo"] = (
-                    "https://assets-prod.services.toffeelive.com/w_240,q_75,f_webp/"
-                    + cid + "/posters/" + path.split("/posters/")[-1]
-                    if "/posters/" in path else "")
-        # is_premium ফ্ল্যাগ
-        for cid in list(found):
-            i = html.find(f'"id":"{cid}"')
-            if i > -1 and '"is_premium":true' in html[i:i + 3500]:
-                found[cid]["premium"] = True
-        log(f"{p.split('/')[-2]}/{p.split('/')[-1]}: {len(found)}")
+        got = 0
+        for ua in UAS[:2]:
+            try:
+                r = fetch(p, ua=ua, timeout=15)
+            except Exception as e:
+                log(f"{p}: {e}")
+                continue
+            body = r.text or ""
+            if got == 0:
+                log(f"{p} ua={UAS.index(ua)} HTTP {r.status_code} len={len(body)}")
+            for cid, name in ANCHOR.findall(body):
+                if cid not in found:
+                    found[cid] = {"id": cid, "name": name.strip(),
+                                  "logo": "", "premium": False}
+                    got += 1
+            if got:
+                break
+        if got == 0:
+            log(f"  first: {body[:140].replace(chr(10), ' ')}")
+
+def discover(slug_map):
+    found = {}
+    from_community(found, slug_map)
+    if len(found) < 40:
+        from_pages(found)
+    for cid, name in SEED_IDS.items():
+        found.setdefault(cid, {"id": cid, "name": name, "logo": "", "premium": False})
     for c in found.values():
-        c.setdefault("premium", False)
         if not c["logo"]:
-            c["logo"] = f"https://assets-prod.services.toffeelive.com/w_240,q_75,f_webp/{c['id']}/posters/x.png"
+            c["logo"] = ("https://assets-prod.services.toffeelive.com/"
+                         f"w_240,q_75,f_webp/{c['id']}/posters/x.png")
     return sorted(found.values(), key=lambda c: c["name"].lower())
 
 # ---------------- MODE: full ----------------
@@ -252,7 +333,8 @@ def load_slugs():
 
 def run_full():
     arm(FULL_BUDGET)
-    chans = discover()
+    slug_map = load_slugs()
+    chans = discover(slug_map)
     log(f"channels: {len(chans)}")
     if not chans:
         return 2
@@ -260,7 +342,6 @@ def run_full():
     with ThreadPoolExecutor(WORKERS) as ex:
         urls = list(ex.map(lambda c: playback(c["id"]), chans))
 
-    slug_map = load_slugs()
     entries, host, tok, tmpl = [], None, None, None
     for c, u in zip(chans, urls):
         h, path, t = split_url(u)
@@ -268,25 +349,23 @@ def run_full():
             continue
         if not tok:
             host, tok = h, t
-            tmpl = re.sub(r"/[^/]+$", "/{}", path).replace("//", "/")
-            if path.endswith("index.m3u8"):
-                tmpl = "/live/{}/index.m3u8"
-            else:
-                tmpl = "/cdn/live/{}/playlist.m3u8"
+            tmpl = ("/live/{}/index.m3u8" if path.endswith("index.m3u8")
+                    else "/cdn/live/{}/playlist.m3u8")
             log(f"token {host} tmpl={tmpl}")
-        m = re.search(r"/(?:cdn/live|live)/([^/]+)/", path)
+        m = SLUG_IN_LINK.search(path)
         if m:
             slug_map[c["id"]] = m.group(1)
         entries.append({"name": c["name"], "group": "Free", "logo": c["logo"],
-                        "url": u, "cid": c["id"], "premium": False})
+                        "url": u, "cid": c["id"]})
     log(f"free: {len(entries)}")
     if not tok:
         return 2
 
     done = {e["cid"] for e in entries}
-    todo = [c for c in chans if c["id"] not in done]
     jobs = []
-    for c in todo:
+    for c in chans:
+        if c["id"] in done:
+            continue
         known = slug_map.get(c["id"])
         cands = ([known] if known else []) + variants(c["name"])[:MAX_PROBE]
         for s in dict.fromkeys(cands):
@@ -303,7 +382,7 @@ def run_full():
     for c, s, path in won.values():
         slug_map[c["id"]] = s
         entries.append({"name": c["name"], "group": "Premium", "logo": c["logo"],
-                        "url": build(host, path, tok), "cid": c["id"], "premium": True})
+                        "url": build(host, path, tok), "cid": c["id"]})
     log(f"premium: {len(won)}")
 
     if not entries:
