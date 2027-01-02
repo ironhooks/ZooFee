@@ -1,0 +1,836 @@
+#EXTM3U x-playlist-name="2310262"
+#EXTINF:-1 tvg-name="Channel 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Channel_1_logo.png",Channel 1
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/52/Somoy_TV_Logo.svg/1200px-Somoy_TV_Logo.svg.png",Somoy TV
+https://drk6xq0vhn.gpcdn.net/live/somoy_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DBC News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/DBC_News_Logo.png",DBC News HD
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Maasranga TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Maasranga_TV_Logo.png",Maasranga TV
+https://mtv.sunplex.live/MAASRANGA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Amar Digital TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Amar Digital TV
+http://115.187.41.216:8080/hls/amardigital/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekattor HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/98/Ekattor_TV_Logo.png",Ekattor HD
+https://drk6xq0vhn.gpcdn.net/live/ekattor_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/Channel_24_Logo_BD.png",Channel 24 HD
+https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/ATN_Bangla_Logo.png",ATN Bangla
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f6/News24_BD_Logo.png",News 24 HD
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="#EXTVLCOPT:http-referrer=https://sm-monirul.xyz" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",#EXTVLCOPT:http-referrer=https://sm-monirul.xyz
+http://103.135.253.32:8080/Star-News/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deepto TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Deepto_TV_Logo.png",Deepto TV HD
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 9 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Channel_9_BD_Logo.png",Channel 9 HD
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel I HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Channel_i_Logo.png",Channel I HD
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla Vision" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/62/Bangla_Vision_Logo.png",Bangla Vision
+https://tvsen5.aynaott.com/banglavision/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/NTV_Bangladesh_Logo.png",NTV
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/Al_Jazeera_English_Logo.svg/1200px-Al_Jazeera_English_Logo.svg.png",Al Jazeera
+https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Independent TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Independent_Television_Bangladesh_Logo.png",Independent TV
+https://drk6xq0vhn.gpcdn.net/live/independent_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Rtv" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Rtv_Logo_%28Bangladesh%29.png",Rtv
+https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 52" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 52
+https://tvsen6.aynaott.com/channel52/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Desh TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Desh_TV_Logo.png",Desh TV
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deshe Bideshe" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Deshe Bideshe
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deshi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Deshi TV
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Enter TV
+https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Matribhumi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Matribhumi TV
+https://live.playmax.live/matribhumi/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/78/Jagonews24.com_logo.png",Jago News 24
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Asian TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/30/Asian_TV_Logo.png",Asian TV
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="G TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/GTV_%28Bangladesh%29_Logo.png",G TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jolsha Bangla BD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Jolsha Bangla BD
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sanonda Tv" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Sanonda Tv
+http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Ananda_TV_Logo.png",Ananda TV
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="BHI Channel" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",BHI Channel
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Mohona TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Mohona_TV_Logo.png",Mohona TV
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/My_TV_Logo.png",MY TV
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/Ekushey_TV_Logo.png",Ekushey TV
+https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ME TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",ME TV
+https://iptvbd.live/metv1080/1080.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/SA_TV_Logo.png",SA TV
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DTV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",DTV
+https://cdn.dtvusa.com/dtv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nagorik TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3d/Nagorik_TV_Logo.png",Nagorik TV
+https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Akash aath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Akash_Aath_Logo.png",Akash aath
+https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DW News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/DW_Logo_%282012%29.svg/1024px-DW_Logo_%282012%29.svg.png",DW News
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN_Logo.svg",CNN
+https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Cricket" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Cricket
+https://drk6xq0vhn.gpcdn.net/live/ten_cricket_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Star_Sports_2_Logo.png",Star Sports 2
+https://tvsen7.aynaott.com/ssport2hd/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="A Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4b/A_Sports_HD_logo.png/250px-A_Sports_HD_logo.png",A Sports
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Eurosports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Eurosport_logo_2015.svg/1200px-Eurosport_logo_2015.svg.png",Eurosports
+https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cricket Gold" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Cricket Gold
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 1 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 3 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 4 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6125/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 5 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6126/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 6 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6127/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 7 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6128/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla
+https://drk6xq0vhn.gpcdn.net/live/zee_bangla_720/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Star_Jalsha_Logo.png",Star Jalsha HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jalsha Movies HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Jalsha_Movies_Logo.png",Jalsha Movies HD
+http://103.151.60.162:2122/play/a00x/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Enter 10 Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/77/Enter10_Bangla_Logo.png",Enter 10 Bangla
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/Colors_Bangla_Cinema_Logo.png",Colors Bangla Cinema
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Gold 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/22/Star_Gold_2_Logo.png",Star Gold 2
+http://103.151.60.162:2122/play/a01v/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Cineplex HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Cineplex HD
+http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRLYmE0cjl5aE9KMStrUlhiUmgxQ2gwZnp0bVp4eHAzejhxSjdDRUFtNi96UkFaOFM2UTZ1T1ZQYmdRL0dmSnZZVUZ4anZkNlZtbzl3a3VSRjJqcVZoZEZueVBDZVdJTDhPM3BnZVR3aTFuOFhTa1FYMnlaYTFZMlJZSVlsNHBTaGV2TjlVaUlJSkFkTmF2NDdoV3hneldzd091YU0rTk9RU1BCRDQyTlJ6UVc3NmptbFJoN2N6d0V5VTIzTHJicGZRPT0#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/86/Colors_TV_logo.svg",Colors
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Plus HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f9/Star_Plus_Logo.png",Star Plus HD
+http://103.151.60.162:2122/play/a0fo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hum TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Hum_TV_Logo.png",Hum TV
+https://drk6xq0vhn.gpcdn.net/live/hum_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="& Picture" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/%26Pictures_Logo.png",& Picture
+https://drk6xq0vhn.gpcdn.net/live/and_picture_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Tv" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Zee_TV_Logo_2017.png",Zee Tv
+https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bollywood" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/59/Zee_Bollywood_Logo.png",Zee Bollywood
+https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony One Hite" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Sony One Hite
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HUM SITARAY HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b5/Hum_Sitaray_Logo.png",HUM SITARAY HD
+https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Durunto" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/72/Durunto_TV_Logo.png",Durunto
+http://103.135.253.32:8080/DORONTU-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Nickelodeon_2010_logo.svg",Nickelodeon
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6848/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/Pogo_TV_logo_%282019%29.png",Pogo
+https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/50/Discovery_Kids_India_logo.png",Discovery Kids
+https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network
+https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network HD+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network HD+
+https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Disnep Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Disney_Channel_Logo.svg/1024px-Disney_Channel_Logo.svg.png",Disnep Channel
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6965/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Disnep jr" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/Disney_Junior_2024_logo.svg/1200px-Disney_Junior_2024_logo.svg.png",Disnep jr
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6967/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zoom Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Zoom_TV_Logo.png",Zoom Music
+https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/9d74044c-182f-48d7-9eeb-2616a58af510:TPE2/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Music India" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Music India
+https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="9XM" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9c/9XM_Logo.png",9XM
+https://wiselp.wiseplayout.com/9XM/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/99/Bangladesh_Television_Logo.png",BTV
+http://103.135.253.32:8080/BTV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5e/Jamuna_TV_Logo.png",Jamuna TV
+http://103.135.253.32:8080/Jamuna-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekattor TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/98/Ekattor_TV_Logo.png",Ekattor TV
+http://103.135.253.32:8080/Ekattor-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/52/Somoy_TV_Logo.svg/1200px-Somoy_TV_Logo.svg.png",Somoy TV
+http://103.135.253.32:8080/SOMOY-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="News 21" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/SA_TV_Logo.png",SA TV
+http://116.204.149.16/satv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/Channel_24_Logo_BD.png",Channel 24
+http://103.135.253.32:8080/Channel-24/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/ATN_Bangla_Logo.png",ATN Bangla
+http://103.135.253.32:8080/ATN-Bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="G Series" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/G-Series-Logo.png",G Series
+https://vods2.aynaott.com/gseriesDrama/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 16" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 16
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7a/ATN_News_Logo.png",ATN News
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Ekhon_TV_Logo.png",Ekhon TV
+http://103.135.253.32:8080/Ekhon-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla Vision" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/62/Bangla_Vision_Logo.png",Bangla Vision
+https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/41/Bangla_TV_Logo.png",Bangla TV
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel S" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7e/Channel_S_Logo.png",Channel S
+http://103.135.253.32:8080/Channel-S/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="RTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Rtv_Logo_%28Bangladesh%29.png",RTV
+https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekushey ETV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/Ekushey_TV_Logo.png",Ekushey ETV
+http://103.135.253.32:8080/ETV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Ananda_TV_Logo.png",Ananda TV
+http://103.135.253.32:8080/Anando-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Global Television HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Global_Television_Bangladesh_Logo.png",Global Television HD
+http://116.204.149.16/globaltv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Independent TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Independent_Television_Bangladesh_Logo.png",Independent TV
+http://103.135.253.32:8080/Indipendent/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Deepto_TV_Logo.png",Deepto TV
+http://103.135.253.32:8080/Deepto-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Matribhumi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Matribhumi TV
+http://live.playmax.live/matribhumi/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Gazi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/GTV_%28Bangladesh%29_Logo.png",Gazi TV
+http://103.135.253.32:8080/Gazi-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/Boishakhi_TV_Logo.png",Boishakhi TV
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Movie Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NRB TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",NRB TV
+https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="iON TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",iON TV
+https://app.ncare.live/live-orgin/iontvuk.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 52" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 52
+http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Al Quran Al Kareem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Quran_Kareem_TV_Logo.png",Al Quran Al Kareem
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Peace TV Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Peace_TV_Bangla_Logo.png",Peace TV Bangla
+http://103.135.253.32:8080/Pace-TV-Bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla
+http://103.135.253.32:8080/ZEE-BANGLA-HD/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Bangla
+http://103.114.11.37:8081/Colors-bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla Sonar" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla Sonar
+http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Jalsha_Movies_Logo.png",Jalsha Movies
+http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SNB Cinema" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",SNB Cinema
+http://103.182.83.246/hls/snbcinema.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ab/Sony_Aath_Logo.png",Sony Aath
+http://103.135.253.32:8080/SONY_AATH/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sun Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Sun_Bangla_Logo.png",Sun Bangla
+http://103.135.253.32:8080/SUN-BANGLA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f9/Star_Plus_Logo.png",Star Plus
+http://103.135.253.32:8080/STAR-PLUS/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DD Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/DD_Bangla_Logo.png",DD Bangla
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="kolkata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Kolkata_TV_Logo.png",kolkata TV
+https://tvsen6.aynaott.com/kolkatatv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/86/Colors_TV_logo.svg",Colors
+http://103.135.253.32:8080/Color-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Epic Crimes" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Epic Crimes
+https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Bharat" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/Star_Bharat_Logo.png",Star Bharat
+http://103.135.253.32:8080/STAR-BHARAT/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hum" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Hum_TV_Logo.png",Hum
+http://103.135.253.32:8080/HUM-TV/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Zee_TV_Logo_2017.png",Zee TV
+http://103.135.253.32:8080/ZEE-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="& Pictures HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/%26Pictures_Logo.png",& Pictures HD
+http://103.135.253.32:8080/PICTURE-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Pal" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/Sony_Pal_Logo.png",Sony Pal
+http://live.balajibroadband.com:3500/render.m3u8?auth=nIbgMuzetxxvOufd_ADaA4gocLIclTA6gU9h577bvGbwa22GHTlIXgIezdIycAyJSht2DKa092eO8j50idw-wnfQaVpeVZxOGsxkQuWMgZzgjKCyA6LysrVbQanDmRZ6325silIFJeqaQ1sUtDA0SuBeZ5DJxL-4OBqzkb6LpZMmA7xrhS5RlmR1tcDSgwYfddjJvawnNB9PyYYPxHIWYBg06_A4v_fIetCdML2HinJ5yzKNrIEDx6JTojFdCZvMCqd9eFo0fsXP1Ipdpx6KrhUtPUm74fGUgJ7iokcWBXbyYg3w_HT3ZoVFG2kcuQOv3ULWh3kDqd_zPhtJjE9V6890xjc=&channel_key_id=474#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Sony_Entertainment_Television_logo_%282020%29.svg",Sony Entertainment
+http://103.135.253.32:8080/SONY-ENTARTANMEN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3e/Sony_Max_Logo.png",Sony Max
+http://103.135.253.32:8080/Sony-Max-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3e/B4U_Movies_Logo.png",B4U Movies
+http://103.135.253.32:8080/B4U-MOVIES/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Cineplex
+http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/Goldmines_Telefilms_Logo.png",Goldmines
+https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Gold 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/22/Star_Gold_2_Logo.png",Star Gold 2
+http://6764400.calivorn.cc/live/MAG2UHMP6K/2poLclRsIj/1020177.m3u8?token=ShNaUBdYGlhBVQ9XAABWXlddWFMIUwJQXQFRVF9YUVMHUlBVUlNZVwZHG0EVTEBdAAlmDVQUWwVVBVFUUQ5NQ0RCV0M7WVxAWUcBVFAMBghRRhVGRF8MUUcNUUlESQgFEwsQA1QEAFZXURVPRF1KTAQWVwVcaQVRE14CAEQDDxRdXR4TC15nBgYIVg0CGggaUUYVRllFERZfWRQJChVDA1hFQFAQVRpYQVEEWlQaHhoCC0wKREQYFl8VIyFEFUMESUVXXxdZVwxBXxUOVU0KGk1GUBdvRARHEUUEBAtcE0MLEwITSBJVAxs6VAwIVldbFQ1WCkMUWxZUFU1HC1YPCEVeQG4UWVxAWUcFUlEPCxoc#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Cinema" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3c/Zee_Cinema_Logo.png",Zee Cinema
+http://103.135.253.32:8080/ZEE-CINEMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg",HBO
+https://tvsen7.aynaott.com/hbo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MN+" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/MN%2B_Logo.png",MN+
+http://103.135.253.32:8080/MN-PLUS/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Sony_Pix_Logo.png",Sony Pix
+https://drk6xq0vhn.gpcdn.net/live/sony_pix_hd_720/chunks.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Star_Movies_Logo.png",Star Movies
+http://103.135.253.32:8080/STAR-MOVIES/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Movies Select" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Star_Movies_Logo.png",Star Movies Select
+http://103.135.253.32:8080/STAR-MOVIES-SEL/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hollywood HD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Hollywood HD
+http://iptv.prosto.tv:7000/ch50/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Dhoom Music Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Dhoom Music Bangla
+https://cdn.devm3u.top/server5/dhoom.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Only Music" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Only Music
+https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1d/Sangeet_Bangla_Logo.png",Sangeet Bangla
+https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Epic Music" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Epic Music
+https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/d68f6612-3a4e-4ed4-9853-fc41801678d1/2.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="YRF Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5a/YRF_Logo.png",YRF Music
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Balle Balle
+https://mcncdndigital.com/worldpunjabitv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hindi Hits HD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Hindi Hits HD
+http://146.59.253.52:8080/hindihitshd/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network HD +" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network HD +
+http://103.135.253.32:8080/CN-NETWORK/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nick" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Nickelodeon_2010_logo.svg",Nick
+http://103.135.253.32:8080/NICK/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nick JR" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/91/Nick_Jr._2009_logo.svg/1200px-Nick_Jr._2009_logo.svg.png",Nick JR
+http://103.135.253.32:8080/NICK-Jr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="EPIX TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",EPIX TV
+https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ZB Cartoon" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",ZB Cartoon
+https://server.zillarbarta.com/zbcatun/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hungama" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/82/Hungama_TV_logo.png",Hungama
+http://103.135.253.32:8080/HUNGAMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zoo Moo" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Zoo Moo
+https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Rongeen TV
+https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Space Toon" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/Spacetoon_logo.png",Space Toon
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/manifest/video/720p1750kbps/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Yay" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Sony_Yay_Logo.png",Sony Yay
+http://103.135.253.32:8080/SONY-YAY/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CGTN Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6f/CGTN_Logo.svg",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CNA_logo_%282019%29.svg",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/ABC_News_Logo_2021.svg",ABC News
+https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNBC TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/CNBC_logo.svg",CNBC TV
+https://tvsen6.aynaott.com/cnbc/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sky News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a2/Sky_News_Logo_2022.svg",Sky News
+https://tvsen5.aynaott.com/skynews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Fox News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Fox_News_Channel_logo.svg",Fox News
+https://tvsen6.aynaott.com/foxnews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2f/National_Geographic_Logo.svg",National Geographic HD
+http://103.135.253.32:8080/NATGEO-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Wild HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2f/National_Geographic_Logo.svg",Wild HD
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b3/Sony_BBC_Earth_Logo.png",Sony BBC Earth HD
+http://103.135.253.32:8080/Sony-BBC-Earth/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Discovery_Channel_Logo_2019.svg",Discovery
+http://103.135.253.32:8080/DISCOVERY/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9a/HGTV_Logo.svg",HGTV
+https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="History TV 18 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/HistoryTV18_logo.png",History TV 18 HD
+https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HISTORY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/HistoryTV18_logo.png",HISTORY TV
+https://tvsen3.aynaott.com/np3JstRE/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Love Nature
+http://27.124.71.27/Love_Nature/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="T Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/T_Sports_Logo.png",T Sports
+http://103.135.253.32:8080/T-SPORTS-FULL-HD/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="PTV Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/PTV_Sports_Logo.png",PTV Sports
+http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/10/Star_Sports_1_Logo.png",Star Sports 1
+http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports Select 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/10/Star_Sports_1_Logo.png",Star Sports Select 1
+http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Star_Sports_2_Logo.png",Star sports 2
+http://103.135.253.32:8080/STAR-SPORTS-2-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ten Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Ten Sports
+http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Ten Cricket
+http://103.135.253.32:8080/TEN-CRECKET/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 1
+http://103.135.253.32:8080/TEN-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 2
+http://103.135.253.32:8080/TEN-2/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 3" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 3
+http://103.135.253.32:8080/TEN-3/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 5" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 5
+http://103.135.253.32:8080/TEN-5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bein Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",Bein Sports 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bein Sports Xtra" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",Bein Sports Xtra
+https://bein-xtra-bein.amagi.tv/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Willow Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Willow_Cricket_Logo.png",Willow Sports
+http://103.135.253.32:8080/WILLOW-SPORTS/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sky Sports Football" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/29/Sky_Sports_Football_logo_2017.svg",Sky Sports Football
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9289/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TSN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/TSN_Logo.png",TSN 2
+https://tvsen7.aynaott.com/tsn2/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TSN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/TSN_Logo.png",TSN 3
+https://tvsen7.aynaott.com/tsn3/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Willow Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Willow_Cricket_Logo.png",Willow Sports 2
+https://tvsen7.aynaott.com/Sports1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Talk Sport" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Talk Sport
+https://tvsen6.aynaott.com/talkSPORT/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TVC Arabic Kids" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",TVC Arabic Kids
+https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Goldmines Bollywood" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/Goldmines_Telefilms_Logo.png",Goldmines Bollywood
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NTV Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/NTV_Bangladesh_Logo.png",NTV Europe
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CMAC TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",CMAC TV
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MADANI TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/03/Madani_Channel_Logo.png",MADANI TV
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Islam TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Islam TV
+https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Accu Weather" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a2/AccuWeather_Logo.png",Accu Weather
+https://amg00684-accuweather-accuweather-plex-jbd2s.amagi.tv/playlist/amg00684-accuweather-accuweather-plex/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="World War TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",World War TV
+https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="AXS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dc/AXS_TV_logo.png",AXS
+https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Travel Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/77/Travel_Channel_Logo.png",Travel Channel
+https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Food_Network_Logo.png",Food Network
+https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="COMEDY CENTRAL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/81/Comedy_Central_Logo_%282011%29.svg",COMEDY CENTRAL
+https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Pix 11" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/WPIX_TV_11_logo.png",Pix 11
+https://tvsen3.aynaott.com/GPHeknR5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="USA TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",USA TV
+https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CBS TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/CBS_Logo_%282020%29.svg",CBS TV
+https://tvsen3.aynaott.com/34fJSjZP/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="9x Jalsha" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/23/9X_Jalwa_Logo.png",9x Jalsha
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="yrf Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5a/YRF_Logo.png",yrf Music
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Baallee" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Baallee
+https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Islamic TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Islamic TV
+https://drk6xq0vhn.gpcdn.net/live/islamic_tv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Iqra Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Iqra Bangla
+#EXTM3U x-playlist-name="2310262"
+#EXTINF:-1 tvg-name="Channel 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/Channel_1_logo.png",Channel 1
+https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/52/Somoy_TV_Logo.svg/1200px-Somoy_TV_Logo.svg.png",Somoy TV
+https://drk6xq0vhn.gpcdn.net/live/somoy_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DBC News HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/74/DBC_News_Logo.png",DBC News HD
+https://tvsen6.aynaott.com/pF66Tkz0qFwP2aMMqHyt/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Maasranga TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/47/Maasranga_TV_Logo.png",Maasranga TV
+https://mtv.sunplex.live/MAASRANGA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Amar Digital TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Amar Digital TV
+http://115.187.41.216:8080/hls/amardigital/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekattor HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/98/Ekattor_TV_Logo.png",Ekattor HD
+https://drk6xq0vhn.gpcdn.net/live/ekattor_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/Channel_24_Logo_BD.png",Channel 24 HD
+https://drk6xq0vhn.gpcdn.net/live/channel_24_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/ATN_Bangla_Logo.png",ATN Bangla
+https://tvsen5.aynaott.com/P3y2URgG7LDe/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="News 24 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f6/News24_BD_Logo.png",News 24 HD
+https://tvsen6.aynaott.com/cdgr3tw6WoG7JyRnLbi0/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="#EXTVLCOPT:http-referrer=https://sm-monirul.xyz" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",#EXTVLCOPT:http-referrer=https://sm-monirul.xyz
+http://103.135.253.32:8080/Star-News/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deepto TV HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Deepto_TV_Logo.png",Deepto TV HD
+https://byphdgllyk.gpcdn.net/hls/deeptotv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 9 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Channel_9_BD_Logo.png",Channel 9 HD
+https://tvsen6.aynaott.com/kajlsd57jnzxyo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel I HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/17/Channel_i_Logo.png",Channel I HD
+https://tvsen6.aynaott.com/FNHpYvGZ7FkCE10PwTHm/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla Vision" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/62/Bangla_Vision_Logo.png",Bangla Vision
+https://tvsen5.aynaott.com/banglavision/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/NTV_Bangladesh_Logo.png",NTV
+https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Al Jazeera" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f3/Al_Jazeera_English_Logo.svg/1200px-Al_Jazeera_English_Logo.svg.png",Al Jazeera
+https://j6nfugukcl.gpcdn.net/tile_7/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Independent TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Independent_Television_Bangladesh_Logo.png",Independent TV
+https://drk6xq0vhn.gpcdn.net/live/independent_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Rtv" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Rtv_Logo_%28Bangladesh%29.png",Rtv
+https://j6nfugukcl.gpcdn.net/tile_6/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 52" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 52
+https://tvsen6.aynaott.com/channel52/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Desh TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Desh_TV_Logo.png",Desh TV
+https://tvsen6.aynaott.com/ryFkXfd1a4CQ7mMdc820/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deshe Bideshe" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Deshe Bideshe
+https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deshi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Deshi TV
+https://deshitv.deshitv24.net/live/myStream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Enter TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Enter TV
+https://live1.entertv.com.bd/entertv/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Matribhumi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Matribhumi TV
+https://live.playmax.live/matribhumi/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jago News 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/78/Jagonews24.com_logo.png",Jago News 24
+https://app.ncare.live/live-orgin/jagonews24.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Asian TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/30/Asian_TV_Logo.png",Asian TV
+https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="G TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/GTV_%28Bangladesh%29_Logo.png",G TV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jolsha Bangla BD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Jolsha Bangla BD
+https://dish.porosh.com.bd/hls/jalshabangla.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sanonda Tv" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Sanonda Tv
+http://live-stream.amarbanglatv.in:8080/hls/sanandatv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Ananda_TV_Logo.png",Ananda TV
+https://tvsen6.aynaott.com/LeUAm4F1iixYns3s3Non/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="BHI Channel" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",BHI Channel
+https://server.livelegitpro.in/bhichannel/bhichannel/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Mohona TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Mohona_TV_Logo.png",Mohona TV
+https://tvsen6.aynaott.com/AkyX5dunzju4cpo26dr7/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/My_TV_Logo.png",MY TV
+https://tvsen6.aynaott.com/XMpHaEf0ANBhv8w6NWR7/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/Ekushey_TV_Logo.png",Ekushey TV
+https://tvsen5.aynaott.com/SyQuXz8sC3TB/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ME TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",ME TV
+https://iptvbd.live/metv1080/1080.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/SA_TV_Logo.png",SA TV
+https://tvsen6.aynaott.com/rELXiuUXqbgzPb06Npom/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DTV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",DTV
+https://cdn.dtvusa.com/dtv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nagorik TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3d/Nagorik_TV_Logo.png",Nagorik TV
+https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Akash aath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Akash_Aath_Logo.png",Akash aath
+https://mumt03.tangotv.in/Dsly5z3HAAKASHAATH/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DW News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b3/DW_Logo_%282012%29.svg/1024px-DW_Logo_%282012%29.svg.png",DW News
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b1/CNN_Logo.svg",CNN
+https://amg01448-samsungin-cnnnow-samsungin-4npqg.amagi.tv/playlist/amg01448-samsungin-cnnnow-samsungin/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Cricket" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Cricket
+https://drk6xq0vhn.gpcdn.net/live/ten_cricket_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Star_Sports_2_Logo.png",Star Sports 2
+https://tvsen7.aynaott.com/ssport2hd/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="A Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/4b/A_Sports_HD_logo.png/250px-A_Sports_HD_logo.png",A Sports
+https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Eurosports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/5a/Eurosport_logo_2015.svg/1200px-Eurosport_logo_2015.svg.png",Eurosports
+https://drk6xq0vhn.gpcdn.net/live/euro_sports_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cricket Gold" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Cricket Gold
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 1 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 1 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6123/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 3 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 3 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6124/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 4 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 4 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6125/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 5 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 5 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6126/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 6 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 6 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6127/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="beIN SPORTS 7 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",beIN SPORTS 7 HD
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6128/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla
+https://drk6xq0vhn.gpcdn.net/live/zee_bangla_720/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla HD
+https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Jalsha HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Star_Jalsha_Logo.png",Star Jalsha HD
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jalsha Movies HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Jalsha_Movies_Logo.png",Jalsha Movies HD
+http://103.151.60.162:2122/play/a00x/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Enter 10 Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/77/Enter10_Bangla_Logo.png",Enter 10 Bangla
+https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_720p/chunks.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Bangla Cinema" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/Colors_Bangla_Cinema_Logo.png",Colors Bangla Cinema
+http://103.114.11.37:8081/Colors-bangla-cinema/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Gold 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/22/Star_Gold_2_Logo.png",Star Gold 2
+http://103.151.60.162:2122/play/a01v/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Cineplex HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Cineplex HD
+http://51.68.240.30:80/WFJobG5hOCtUSHh5VVpDQWJmL2tsemtuQ0VtMEFLbjh1aUZXUzNaUWRsTkpQek1XR3dsRGhCc3JMTmRrNjZad3U0RXhOdUdxVGhRVy9GWGcrSEtBSlY1YXQrZFhTQ2pqWlpaZ1REV2NDczBKOGkwN1pnMzJZdE4xZ09WUlNCSWRoVEJaNkpZTjdRdEJvbkEyS2FXSjRLYmE0cjl5aE9KMStrUlhiUmgxQ2gwZnp0bVp4eHAzejhxSjdDRUFtNi96UkFaOFM2UTZ1T1ZQYmdRL0dmSnZZVUZ4anZkNlZtbzl3a3VSRjJqcVZoZEZueVBDZVdJTDhPM3BnZVR3aTFuOFhTa1FYMnlaYTFZMlJZSVlsNHBTaGV2TjlVaUlJSkFkTmF2NDdoV3hneldzd091YU0rTk9RU1BCRDQyTlJ6UVc3NmptbFJoN2N6d0V5VTIzTHJicGZRPT0#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/86/Colors_TV_logo.svg",Colors
+https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/media-udh.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Plus HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f9/Star_Plus_Logo.png",Star Plus HD
+http://103.151.60.162:2122/play/a0fo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hum TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Hum_TV_Logo.png",Hum TV
+https://drk6xq0vhn.gpcdn.net/live/hum_tv_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="& Picture" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/%26Pictures_Logo.png",& Picture
+https://drk6xq0vhn.gpcdn.net/live/and_picture_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Tv" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Zee_TV_Logo_2017.png",Zee Tv
+https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bollywood" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/59/Zee_Bollywood_Logo.png",Zee Bollywood
+https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony One Hite" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Sony One Hite
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HUM SITARAY HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b5/Hum_Sitaray_Logo.png",HUM SITARAY HD
+https://j6nfugukcl.gpcdn.net/tile_2/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Durunto" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/72/Durunto_TV_Logo.png",Durunto
+http://103.135.253.32:8080/DORONTU-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Nickelodeon_2010_logo.svg",Nickelodeon
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6848/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Pogo" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/Pogo_TV_logo_%282019%29.png",Pogo
+https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Discovery Kids" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/50/Discovery_Kids_India_logo.png",Discovery Kids
+https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network
+https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network HD+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network HD+
+https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Disnep Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Disney_Channel_Logo.svg/1024px-Disney_Channel_Logo.svg.png",Disnep Channel
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6965/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Disnep jr" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/e/e4/Disney_Junior_2024_logo.svg/1200px-Disney_Junior_2024_logo.svg.png",Disnep jr
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/6967/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zoom Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Zoom_TV_Logo.png",Zoom Music
+https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/9d74044c-182f-48d7-9eeb-2616a58af510:TPE2/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Music India" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Music India
+https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="9XM" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9c/9XM_Logo.png",9XM
+https://wiselp.wiseplayout.com/9XM/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="BTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/99/Bangladesh_Television_Logo.png",BTV
+http://103.135.253.32:8080/BTV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jamuna TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5e/Jamuna_TV_Logo.png",Jamuna TV
+http://103.135.253.32:8080/Jamuna-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekattor TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/98/Ekattor_TV_Logo.png",Ekattor TV
+http://103.135.253.32:8080/Ekattor-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Somoy TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/5/52/Somoy_TV_Logo.svg/1200px-Somoy_TV_Logo.svg.png",Somoy TV
+http://103.135.253.32:8080/SOMOY-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="News 21" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",News 21
+http://103.190.133.68:1935/news21live/live/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SA TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/SA_TV_Logo.png",SA TV
+http://116.204.149.16/satv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 24" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/07/Channel_24_Logo_BD.png",Channel 24
+http://103.135.253.32:8080/Channel-24/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/ATN_Bangla_Logo.png",ATN Bangla
+http://103.135.253.32:8080/ATN-Bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="G Series" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/G-Series-Logo.png",G Series
+https://vods2.aynaott.com/gseriesDrama/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 16" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 16
+http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel16bd.stream/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ATN News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7a/ATN_News_Logo.png",ATN News
+https://tvsen6.aynaott.com/da6WMXAk/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekhon TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/ce/Ekhon_TV_Logo.png",Ekhon TV
+http://103.135.253.32:8080/Ekhon-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla Vision" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/62/Bangla_Vision_Logo.png",Bangla Vision
+https://tvsen5.aynaott.com/tgUzpPc9r6xw/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bangla TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/41/Bangla_TV_Logo.png",Bangla TV
+https://tvsen6.aynaott.com/39ee93nUbCCmm5LsyD4t/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel S" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7e/Channel_S_Logo.png",Channel S
+http://103.135.253.32:8080/Channel-S/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="RTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Rtv_Logo_%28Bangladesh%29.png",RTV
+https://tvsen5.aynaott.com/ba47dHpDk3Se/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ekushey ETV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8f/Ekushey_TV_Logo.png",Ekushey ETV
+http://103.135.253.32:8080/ETV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ananda TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/65/Ananda_TV_Logo.png",Ananda TV
+http://103.135.253.32:8080/Anando-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Global Television HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Global_Television_Bangladesh_Logo.png",Global Television HD
+http://116.204.149.16/globaltv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Independent TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Independent_Television_Bangladesh_Logo.png",Independent TV
+http://103.135.253.32:8080/Indipendent/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/Deepto_TV_Logo.png",Deepto TV
+http://103.135.253.32:8080/Deepto-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Matribhumi TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Matribhumi TV
+http://live.playmax.live/matribhumi/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Gazi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/91/GTV_%28Bangladesh%29_Logo.png",Gazi TV
+http://103.135.253.32:8080/Gazi-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Boishakhi TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/Boishakhi_TV_Logo.png",Boishakhi TV
+https://tvsen6.aynaott.com/1d3uG9VCgrR9DRtWZM57/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Movie Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Movie Bangla
+http://alvetv.com/moviebanglatv/8080/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NRB TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",NRB TV
+https://app.ncare.live/live-orgin/nrb-eu.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="iON TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",iON TV
+https://app.ncare.live/live-orgin/iontvuk.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Channel 52" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Channel 52
+http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Al Quran Al Kareem" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/Quran_Kareem_TV_Logo.png",Al Quran Al Kareem
+https://cdn-globecast.akamaized.net/live/eds/saudi_quran/hls_roku/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Peace TV Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Peace_TV_Bangla_Logo.png",Peace TV Bangla
+http://103.135.253.32:8080/Pace-TV-Bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla
+http://103.135.253.32:8080/ZEE-BANGLA-HD/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Bangla
+http://103.114.11.37:8081/Colors-bangla/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Bangla Sonar" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/da/Zee_Bangla_Logo_2022.png",Zee Bangla Sonar
+http://103.135.253.32:8080/ZEE-BANGLA-CINEMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Jalsha Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Jalsha_Movies_Logo.png",Jalsha Movies
+http://103.135.253.32:8080/Jalsha_movies-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="SNB Cinema" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",SNB Cinema
+http://103.182.83.246/hls/snbcinema.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Aath" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ab/Sony_Aath_Logo.png",Sony Aath
+http://103.135.253.32:8080/SONY_AATH/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sun Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/8c/Sun_Bangla_Logo.png",Sun Bangla
+http://103.135.253.32:8080/SUN-BANGLA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Plus" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f9/Star_Plus_Logo.png",Star Plus
+http://103.135.253.32:8080/STAR-PLUS/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="DD Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/DD_Bangla_Logo.png",DD Bangla
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="kolkata TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Kolkata_TV_Logo.png",kolkata TV
+https://tvsen6.aynaott.com/kolkatatv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/86/Colors_TV_logo.svg",Colors
+http://103.135.253.32:8080/Color-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Epic Crimes" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Epic Crimes
+https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Bharat" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/Star_Bharat_Logo.png",Star Bharat
+http://103.135.253.32:8080/STAR-BHARAT/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hum" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/Hum_TV_Logo.png",Hum
+http://103.135.253.32:8080/HUM-TV/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Zee_TV_Logo_2017.png",Zee TV
+http://103.135.253.32:8080/ZEE-TV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="& Pictures HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/52/%26Pictures_Logo.png",& Pictures HD
+http://103.135.253.32:8080/PICTURE-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Pal" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/f3/Sony_Pal_Logo.png",Sony Pal
+http://live.balajibroadband.com:3500/render.m3u8?auth=nIbgMuzetxxvOufd_ADaA4gocLIclTA6gU9h577bvGbwa22GHTlIXgIezdIycAyJSht2DKa092eO8j50idw-wnfQaVpeVZxOGsxkQuWMgZzgjKCyA6LysrVbQanDmRZ6325silIFJeqaQ1sUtDA0SuBeZ5DJxL-4OBqzkb6LpZMmA7xrhS5RlmR1tcDSgwYfddjJvawnNB9PyYYPxHIWYBg06_A4v_fIetCdML2HinJ5yzKNrIEDx6JTojFdCZvMCqd9eFo0fsXP1Ipdpx6KrhUtPUm74fGUgJ7iokcWBXbyYg3w_HT3ZoVFG2kcuQOv3ULWh3kDqd_zPhtJjE9V6890xjc=&channel_key_id=474#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Entertainment" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/Sony_Entertainment_Television_logo_%282020%29.svg",Sony Entertainment
+http://103.135.253.32:8080/SONY-ENTARTANMEN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Max" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3e/Sony_Max_Logo.png",Sony Max
+http://103.135.253.32:8080/Sony-Max-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="B4U Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3e/B4U_Movies_Logo.png",B4U Movies
+http://103.135.253.32:8080/B4U-MOVIES/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Colors Cineplex" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5b/Colors_Cineplex_Logo.png",Colors Cineplex
+http://103.135.253.32:8080/COLOR-CINEPLEX/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/Goldmines_Telefilms_Logo.png",Goldmines
+https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Gold 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/22/Star_Gold_2_Logo.png",Star Gold 2
+http://6764400.calivorn.cc/live/MAG2UHMP6K/2poLclRsIj/1020177.m3u8?token=ShNaUBdYGlhBVQ9XAABWXlddWFMIUwJQXQFRVF9YUVMHUlBVUlNZVwZHG0EVTEBdAAlmDVQUWwVVBVFUUQ5NQ0RCV0M7WVxAWUcBVFAMBghRRhVGRF8MUUcNUUlESQgFEwsQA1QEAFZXURVPRF1KTAQWVwVcaQVRE14CAEQDDxRdXR4TC15nBgYIVg0CGggaUUYVRllFERZfWRQJChVDA1hFQFAQVRpYQVEEWlQaHhoCC0wKREQYFl8VIyFEFUMESUVXXxdZVwxBXxUOVU0KGk1GUBdvRARHEUUEBAtcE0MLEwITSBJVAxs6VAwIVldbFQ1WCkMUWxZUFU1HC1YPCEVeQG4UWVxAWUcFUlEPCxoc#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zee Cinema" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3c/Zee_Cinema_Logo.png",Zee Cinema
+http://103.135.253.32:8080/ZEE-CINEMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/de/HBO_logo.svg",HBO
+https://tvsen7.aynaott.com/hbo/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MN+" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7b/MN%2B_Logo.png",MN+
+http://103.135.253.32:8080/MN-PLUS/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Pix" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Sony_Pix_Logo.png",Sony Pix
+https://drk6xq0vhn.gpcdn.net/live/sony_pix_hd_720/chunks.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Movies" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Star_Movies_Logo.png",Star Movies
+http://103.135.253.32:8080/STAR-MOVIES/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Movies Select" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1a/Star_Movies_Logo.png",Star Movies Select
+http://103.135.253.32:8080/STAR-MOVIES-SEL/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hollywood HD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Hollywood HD
+http://iptv.prosto.tv:7000/ch50/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Dhoom Music Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Dhoom Music Bangla
+https://cdn.devm3u.top/server5/dhoom.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Only Music" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Only Music
+https://mumbai-edge.smartplaytv.in/OnlyMusic/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/1d/Sangeet_Bangla_Logo.png",Sangeet Bangla
+https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Epic Music" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Epic Music
+https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/d68f6612-3a4e-4ed4-9853-fc41801678d1/2.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="YRF Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5a/YRF_Logo.png",YRF Music
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Balle Balle
+https://mcncdndigital.com/worldpunjabitv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hindi Hits HD" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Hindi Hits HD
+http://146.59.253.52:8080/hindihitshd/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Cartoon Network HD +" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/Cartoon_Network_2010_logo.svg",Cartoon Network HD +
+http://103.135.253.32:8080/CN-NETWORK/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nick" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/Nickelodeon_2010_logo.svg",Nick
+http://103.135.253.32:8080/NICK/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Nick JR" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/9/91/Nick_Jr._2009_logo.svg/1200px-Nick_Jr._2009_logo.svg.png",Nick JR
+http://103.135.253.32:8080/NICK-Jr/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="EPIX TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",EPIX TV
+https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ZB Cartoon" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",ZB Cartoon
+https://server.zillarbarta.com/zbcatun/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Hungama" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/82/Hungama_TV_logo.png",Hungama
+http://103.135.253.32:8080/HUNGAMA/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Zoo Moo" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Zoo Moo
+https://zoomoo-samsungau.amagi.tv/playlist720p.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Rongeen TV
+https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Space Toon" tvg-logo="https://upload.wikimedia.org/wikipedia/en/f/fc/Spacetoon_logo.png",Space Toon
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-spacetoon/d8382fb9ab4b2307058f12c7ea90db54/manifest/video/720p1750kbps/video.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Yay" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4b/Sony_Yay_Logo.png",Sony Yay
+http://103.135.253.32:8080/SONY-YAY/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CGTN Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/en/6/6f/CGTN_Logo.svg",CGTN Documentary
+https://english-livebkali.cgtn.com/live/doccgtn_1.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CNA_logo_%282019%29.svg",CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="ABC News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/bd/ABC_News_Logo_2021.svg",ABC News
+https://tvsen6.aynaott.com/ABCxzdsdNews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CNBC TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e3/CNBC_logo.svg",CNBC TV
+https://tvsen6.aynaott.com/cnbc/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sky News" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a2/Sky_News_Logo_2022.svg",Sky News
+https://tvsen5.aynaott.com/skynews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Fox News" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/67/Fox_News_Channel_logo.svg",Fox News
+https://tvsen6.aynaott.com/foxnews/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="National Geographic HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2f/National_Geographic_Logo.svg",National Geographic HD
+http://103.135.253.32:8080/NATGEO-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Wild HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/2f/National_Geographic_Logo.svg",Wild HD
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony BBC Earth HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/b3/Sony_BBC_Earth_Logo.png",Sony BBC Earth HD
+http://103.135.253.32:8080/Sony-BBC-Earth/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3b/Discovery_Channel_Logo_2019.svg",Discovery
+http://103.135.253.32:8080/DISCOVERY/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/9/9a/HGTV_Logo.svg",HGTV
+https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="History TV 18 HD" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/HistoryTV18_logo.png",History TV 18 HD
+https://n18syndication.akamaized.net/bpk-tv/History_TV18_Hindi_NW18_MOB/output01/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="HISTORY TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/HistoryTV18_logo.png",HISTORY TV
+https://tvsen3.aynaott.com/np3JstRE/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Love Nature
+http://27.124.71.27/Love_Nature/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="T Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/3a/T_Sports_Logo.png",T Sports
+http://103.135.253.32:8080/T-SPORTS-FULL-HD/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="PTV Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/PTV_Sports_Logo.png",PTV Sports
+http://103.135.253.32:8080/PTV-SPORTS/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/10/Star_Sports_1_Logo.png",Star Sports 1
+http://103.135.253.32:8080/STAR-SPORTS-1-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star Sports Select 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/10/Star_Sports_1_Logo.png",Star Sports Select 1
+http://103.135.253.32:8080/STAR-SPORTS-SELECT-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Star sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Star_Sports_2_Logo.png",Star sports 2
+http://103.135.253.32:8080/STAR-SPORTS-2-HD/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ten Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Ten Sports
+http://103.135.253.32:8080/Ten-Sports/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Ten Cricket" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Ten Cricket
+http://103.135.253.32:8080/TEN-CRECKET/tracks-v1a1/mono.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 1
+http://103.135.253.32:8080/TEN-1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 2
+http://103.135.253.32:8080/TEN-2/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 3" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 3
+http://103.135.253.32:8080/TEN-3/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sony Ten Sports 5" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/f1/Sony_Ten_1_Logo.svg/1200px-Sony_Ten_1_Logo.svg.png",Sony Ten Sports 5
+http://103.135.253.32:8080/TEN-5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bein Sports 1" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",Bein Sports 1
+http://27.124.71.27/beIN_Sports_1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Bein Sports Xtra" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/4/46/BeIN_Sports_1_Logo_%28Middle_East%29.svg/1200px-BeIN_Sports_1_Logo_%28Middle_East%29.svg.png",Bein Sports Xtra
+https://bein-xtra-bein.amagi.tv/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Willow Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Willow_Cricket_Logo.png",Willow Sports
+http://103.135.253.32:8080/WILLOW-SPORTS/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Sky Sports Football" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/29/Sky_Sports_Football_logo_2017.svg",Sky Sports Football
+http://2756d46c.akciatv.ru/iptv/7FRNF6CY9A9TG3/9289/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TSN 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/TSN_Logo.png",TSN 2
+https://tvsen7.aynaott.com/tsn2/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TSN 3" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/TSN_Logo.png",TSN 3
+https://tvsen7.aynaott.com/tsn3/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Willow Sports 2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/1/18/Willow_Cricket_Logo.png",Willow Sports 2
+https://tvsen7.aynaott.com/Sports1/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Talk Sport" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Talk Sport
+https://tvsen6.aynaott.com/talkSPORT/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="TVC Arabic Kids" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",TVC Arabic Kids
+https://tvsen6.aynaott.com/TVCArabicKids/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Goldmines Bollywood" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4e/Goldmines_Telefilms_Logo.png",Goldmines Bollywood
+https://tvsen6.aynaott.com/55xNrLdf/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="NTV Europe" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/42/NTV_Bangladesh_Logo.png",NTV Europe
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/ntvuk00332211.stream/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CMAC TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",CMAC TV
+https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="MADANI TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/03/Madani_Channel_Logo.png",MADANI TV
+https://tvsen3.aynaott.com/z24qLsqV/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Islam TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Islam TV
+https://tvsen1.aynaott.com/bB3A5dyq/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Accu Weather" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/a2/AccuWeather_Logo.png",Accu Weather
+https://amg00684-accuweather-accuweather-plex-jbd2s.amagi.tv/playlist/amg00684-accuweather-accuweather-plex/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="World War TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",World War TV
+https://aenetworks-worldwartv-rakuten.amagi.tv/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="AXS" tvg-logo="https://upload.wikimedia.org/wikipedia/en/d/dc/AXS_TV_logo.png",AXS
+https://tvsen3.aynaott.com/P2fJzfsg/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Travel Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/77/Travel_Channel_Logo.png",Travel Channel
+https://tvsen3.aynaott.com/sFwCR6Fu/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/87/Food_Network_Logo.png",Food Network
+https://tvsen3.aynaott.com/7hm4TfVp/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="COMEDY CENTRAL" tvg-logo="https://upload.wikimedia.org/wikipedia/en/8/81/Comedy_Central_Logo_%282011%29.svg",COMEDY CENTRAL
+https://tvsen3.aynaott.com/5fUWDMxZ/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Pix 11" tvg-logo="https://upload.wikimedia.org/wikipedia/en/3/36/WPIX_TV_11_logo.png",Pix 11
+https://tvsen3.aynaott.com/GPHeknR5/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="USA TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",USA TV
+https://tvsen3.aynaott.com/dbbcY6NG/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="CBS TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e6/CBS_Logo_%282020%29.svg",CBS TV
+https://tvsen3.aynaott.com/34fJSjZP/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="9x Jalsha" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/23/9X_Jalwa_Logo.png",9x Jalsha
+https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="yrf Music" tvg-logo="https://upload.wikimedia.org/wikipedia/en/5/5a/YRF_Logo.png",yrf Music
+https://amg01412-xiaomiasia-yrfmusic-xiaomi-1rmk2.amagi.tv/playlist/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Baallee" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Baallee
+https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Islamic TV" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Islamic TV
+https://drk6xq0vhn.gpcdn.net/live/islamic_tv/index.m3u8#fb:M3U_World_4K
+#EXTINF:-1 tvg-name="Iqra Bangla" tvg-logo="https://i.postimg.cc/J47pjBQZ/m3uworld4k.png",Iqra Bangla
